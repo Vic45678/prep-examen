@@ -1,0 +1,24 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Variables de entorno (NUNCA subir)
+.env
+.env.*
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de base de datos
+*.db
+*.sqlite3
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
