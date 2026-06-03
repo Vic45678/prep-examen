@@ -18,3 +18,12 @@ Este proyecto es un gestor de notas ligero desarrollado en Python, diseñado par
    ```bash
    git clone <url-de-tu-repositorio>
    cd prep-examen
+
+## Configuración
+Crea un archivo `.env` en la raíz de tu proyecto siguiendo este ejemplo:
+
+```env
+# Ejemplo de configuración
+APP_NAME=nombre_de_tu_app
+APP_VERSION=1.0
+DEBUG=False
