@@ -24,3 +24,16 @@ def mostrar_config():
 # Ejecución del programa
 config = mostrar_config()
 print(f"Configuración cargada: {len(config)} variables")
+
+
+def calcular_promedio(notas):
+    """
+    Calcula el promedio de una lista de notas numéricas.
+
+    Si la lista está vacía, la función retorna 0.0 para evitar errores de
+    división por cero. Es capaz de procesar tanto números enteros como
+    de punto flotante.
+    """
+    if not notas:
+        return 0.0
+    return sum(notas) / len(notas)
